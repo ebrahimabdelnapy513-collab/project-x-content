@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": null,
+  "updatedAt": "2026-12-12T10:20:08.845Z",
   "categories": [
     "دراما",
     "أكشن",
@@ -11,9 +11,183 @@
     "حواري",
     "قصص",
     "أطفال",
-    "وثائقي"
+    "وثائقي",
+    "خيال علمي",
+    "علمي"
   ],
-  "items": [],
-  "channels": [],
+  "items": [
+    {
+      "id": "bbb",
+      "type": "movie",
+      "title": "Big Buck Bunny",
+      "category": "أطفال",
+      "year": 2008,
+      "duration": "10 دقائق",
+      "description": "أرنب عملاق لطيف ينتقم من متنمرين في الغابة. فيلم مفتوح المصدر من Blender Foundation.",
+      "posterUrl": "https://archive.org/download/BigBuckBunny_124/__ia_thumb.jpg",
+      "streamUrl": "https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4",
+      "rightsHolder": "Blender Foundation — رخصة Creative Commons BY 3.0 (Archive.org)",
+      "licenseStart": "2026-12-12",
+      "licenseEnd": null,
+      "visible": true,
+      "featured": true,
+      "seasons": []
+    },
+    {
+      "id": "sintel",
+      "type": "movie",
+      "title": "Sintel",
+      "category": "دراما",
+      "year": 2010,
+      "duration": "15 دقيقة",
+      "description": "فتاة شابة تبحث عن التنين الصغير الذي أنقذته يومًا. فيلم فانتازيا مفتوح المصدر.",
+      "posterUrl": "https://archive.org/download/Sintel/__ia_thumb.jpg",
+      "streamUrl": "https://archive.org/download/Sintel/sintel-2048-stereo.mp4",
+      "rightsHolder": "Blender Foundation — رخصة Creative Commons BY 3.0 (Archive.org)",
+      "licenseStart": "2026-12-12",
+      "licenseEnd": null,
+      "visible": true,
+      "featured": true,
+      "seasons": []
+    },
+    {
+      "id": "tears-of-steel",
+      "type": "movie",
+      "title": "Tears of Steel",
+      "category": "خيال علمي",
+      "year": 2012,
+      "duration": "12 دقيقة",
+      "description": "علماء في أمستردام يحاولون إنقاذ العالم من روبوتات متمردة بإعادة تمثيل لحظة من الماضي.",
+      "posterUrl": "https://archive.org/download/Tears-of-Steel/__ia_thumb.jpg",
+      "streamUrl": "https://archive.org/download/Tears-of-Steel/tears_of_steel_720p.mp4",
+      "rightsHolder": "Blender Foundation — رخصة Creative Commons BY 3.0 (Archive.org)",
+      "licenseStart": "2026-12-12",
+      "licenseEnd": null,
+      "visible": true,
+      "featured": false,
+      "seasons": []
+    },
+    {
+      "id": "elephants-dream",
+      "type": "movie",
+      "title": "Elephants Dream",
+      "category": "غموض",
+      "year": 2006,
+      "duration": "11 دقيقة",
+      "description": "أول فيلم مفتوح المصدر في التاريخ: رحلة غريبة داخل آلة لا نهائية.",
+      "posterUrl": "https://archive.org/download/ElephantsDream/__ia_thumb.jpg",
+      "streamUrl": "https://archive.org/download/ElephantsDream/ed_hd.mp4",
+      "rightsHolder": "Blender Foundation — رخصة Creative Commons BY 3.0 (Archive.org)",
+      "licenseStart": "2026-12-12",
+      "licenseEnd": null,
+      "visible": true,
+      "featured": false,
+      "seasons": []
+    },
+    {
+      "id": "spring",
+      "type": "movie",
+      "title": "Spring",
+      "category": "دراما",
+      "year": 2019,
+      "duration": "8 دقائق",
+      "description": "راعية شابة وروح غابة يواجهان دورة الحياة والموت في فيلم قصير مؤثر.",
+      "posterUrl": "https://archive.org/download/springopenmovie/__ia_thumb.jpg",
+      "streamUrl": "https://archive.org/download/springopenmovie/springopenmovie.mp4",
+      "rightsHolder": "Blender Foundation — رخصة Creative Commons BY 4.0 (Archive.org)",
+      "licenseStart": "2026-12-12",
+      "licenseEnd": null,
+      "visible": true,
+      "featured": false,
+      "seasons": []
+    },
+    {
+      "id": "cosmos-laundromat",
+      "type": "movie",
+      "title": "Cosmos Laundromat",
+      "category": "كوميديا",
+      "year": 2015,
+      "duration": "12 دقيقة",
+      "description": "رجل يائس يقابل بائعًا غامضًا يعرض عليه حياة أخرى في مغسلة كونية.",
+      "posterUrl": "https://archive.org/download/CosmosLaundromatFirstCycle/__ia_thumb.jpg",
+      "streamUrl": "https://archive.org/download/CosmosLaundromatFirstCycle/Cosmos%20Laundromat%20-%20First%20Cycle%20(1080p).mp4",
+      "rightsHolder": "Blender Foundation — رخصة Creative Commons BY 4.0 (Archive.org)",
+      "licenseStart": "2026-12-12",
+      "licenseEnd": null,
+      "visible": true,
+      "featured": false,
+      "seasons": []
+    },
+    {
+      "id": "agent327",
+      "type": "program",
+      "title": "Agent 327: Operation Barbershop",
+      "category": "أكشن",
+      "year": 2017,
+      "duration": "4 دقائق",
+      "description": "عميل سري هولندي في مهمة داخل محل حلاقة. فيلم قصير مفتوح المصدر.",
+      "posterUrl": "https://archive.org/download/agent327operationbarbershop/__ia_thumb.jpg",
+      "streamUrl": "https://archive.org/download/agent327operationbarbershop/agent327.mp4",
+      "rightsHolder": "Blender Foundation — رخصة Creative Commons BY-ND 4.0 (Archive.org)",
+      "licenseStart": "2026-12-12",
+      "licenseEnd": null,
+      "visible": true,
+      "featured": false,
+      "seasons": []
+    },
+    {
+      "id": "blender-shorts-series",
+      "type": "series",
+      "title": "مختارات Blender المفتوحة",
+      "category": "دراما",
+      "year": 2019,
+      "duration": "3 حلقات",
+      "description": "مجموعة أفلام قصيرة مفتوحة المصدر من Blender Foundation مرتبة كحلقات.",
+      "posterUrl": "https://archive.org/download/springopenmovie/__ia_thumb.jpg",
+      "streamUrl": "",
+      "rightsHolder": "Blender Foundation — رخصة Creative Commons BY 3.0/4.0 (Archive.org)",
+      "licenseStart": "2026-12-12",
+      "licenseEnd": null,
+      "visible": true,
+      "featured": true,
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            {
+              "id": "ep-bbb",
+              "title": "الحلقة 1: Big Buck Bunny",
+              "duration": "10 دقائق",
+              "streamUrl": "https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4"
+            },
+            {
+              "id": "ep-sintel",
+              "title": "الحلقة 2: Sintel",
+              "duration": "15 دقيقة",
+              "streamUrl": "https://archive.org/download/Sintel/sintel-2048-stereo.mp4"
+            },
+            {
+              "id": "ep-spring",
+              "title": "الحلقة 3: Spring",
+              "duration": "8 دقائق",
+              "streamUrl": "https://archive.org/download/springopenmovie/springopenmovie.mp4"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "id": "nasa-tv",
+      "name": "NASA TV — بث مباشر",
+      "category": "علمي",
+      "streamUrl": "https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8",
+      "logoUrl": "",
+      "rightsHolder": "NASA — بث عام من وكالة الفضاء الأمريكية",
+      "licenseEnd": null,
+      "visible": true
+    }
+  ],
   "matches": []
 }
